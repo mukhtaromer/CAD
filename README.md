@@ -11,8 +11,6 @@ and a PDF drawing that can be viewed directly on GitHub.
 | Opp.3: stepped block | 2022 | 100 × 40 × 22 block with a stepped profile, an R45 cylindrical groove and a counterbored Ø10/Ø21 hole located with position tolerance Ø0.1 to datums A, B and C | [Opp3.f3d](Opp3.f3d) | [PDF](Opp.%203%20Drawing.pdf) |
 | Baseplate | 2022 | 80 × 60 × 15 plate with a Ø24 H8 recess and two counterbored Ø4.2 holes, section A-A at 1:1 | [Baseplate.f3d](Baseplate.f3d) | [PDF](Baseplate%20Tegning.pdf) |
 
-The 2022 parts are course exercises from my first year at NTNU (*Opp.* = *oppgave*, exercise).
-The bearing housing is a later, more complete drawing with fits, geometric tolerances and manufacturing notes.
 
 Mukhtar Omer, MSc student in Mechanical Engineering, NTNU.
 See also my [CFD repository](https://github.com/mukhtaromer/CFD).
